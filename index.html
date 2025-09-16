@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>სკოლის ღონისძიება</title>
+</head>
+<body>
+    <form action="#" method="post">
+    <h2>სკოლის ღონისძიების ფორმა</h2>
+     
+        <!-- აქ უნდა ჩავსვა მოსწავლის სახ და გვარი-->
+        <div> 
+            <label for="Fullnmame">მოსწავლის სახელი და გვარი</label><br>
+            <input type="text" placeholder="სახელი და გვარი">
+        </div>
+        
+        <!--აქ უნდა ჩავსვა მოსწავლის მეილი-->
+        <div>
+            <label for="email">მოსწავლის მეილი</label><br>
+            <input type="email" placeholder="მეილი">
+        </div>
+        
+        <!--აქ უნდა ჩავსვა მოსწავლი ID-->
+        <div>
+            <label for="ID">მოსწავლის ID(6 ციფრი)</label><br>
+            <input type="text" placeholder="ID">
+        </div>
+
+        <!--აქ უნდა ჩავსვა -->
+        <div>
+            <label for="event Date">ღონისძიების თარიღი</label><br>
+            <input type="date">
+       
+          <!--მაისურის ზომა, რადიო ღილაკები-->  
+         <p>მაისურის ზომა</p>   
+            <input type="radio" id="sizeS" name="tshirtSize" value="S">
+            <label for="sizeS">S</label><br>
+
+            <input type="radio" id="sizeM" name="tshirtSize" value="M">
+            <label for="sizeM">M</label><br>
+
+            <input type="radio" id="sizeL" name="tshirtSize" value="L">
+            <label for="sizeL">L</label><br>
+            
+            <input type="radio" id="sizeXL" name="tshirtSize" value="XL">
+            <label for="sizeXL">XL</label><br>
+        </div>
+            
+        <!-- აქ ვაკეთებ საკონაქტო პირს-->
+        <div>
+            <label for="contactPerson">საკონტაქტო პირი</label><br>
+            <input type="text" placeholder="სახელი და გვარი">
+        </div>
+        <!--აქ უნდა ჩავსვა ტელეფონის გრაფა-->
+        <div>
+            <label for="phoneNumber">ტელეფონის ნომერი</label><br>
+            <input type="Tel">
+        </div>
+        
+        <!--აქ პირობები-->
+        <div>
+            <input type="checkbox">
+            <label for="agreement">ვეთანხმები პირობებს</label>
+        </div>
+        <!--აქ ღილაკები-->
+        <div>
+            <button type="submit">გაგზავნა</button>
+            <button type="reset">დარესეტება</button>
+        </div>
+    </form>
+</body>
+</html>
